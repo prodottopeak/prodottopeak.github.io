@@ -22,6 +22,16 @@ def validate(data):
             raise ValueError('Invalid App Store URL')
         for key in ['url','art','support','privacy']:
             if not app[key].startswith('/') or app[key].startswith('//') or '..' in app[key]:raise ValueError(f'Invalid local URL: {key}')
+        if 'guide' in app:
+            if not re.fullmatch(r'/[a-z0-9/-]+/', app['guide']) or not app['guide'].startswith(app['url']):
+                raise ValueError('Expected the guide below its app URL')
+            if not app.get('guide_label'):
+                raise ValueError('The guide needs a descriptive link')
+        for path in app.get('localized_urls', []):
+            if not re.fullmatch(r'/[a-z0-9/-]+/', path) or not path.startswith(app['url']):
+                raise ValueError('Expected a localized page below its app URL')
+        if 'last_modified' in app:
+            datetime.date.fromisoformat(app['last_modified'])
         if not re.fullmatch('[a-zA-Z0-9.-]+',app['repo']) or '..' in app['repo']:raise ValueError('Invalid repository')
         if Path(app['site_dir']).is_absolute() or '..' in Path(app['site_dir']).parts:raise ValueError('Invalid site directory')
     if sum(a.get('featured',False) for a in data['apps'])>4:raise ValueError('Select at most four featured apps; the directory contains every app.')
@@ -39,7 +49,8 @@ def card(a,directory=False):
         store_url = a.get('app_store_url') if a['status'] == 'available' else None
         nav_label = "links" if store_url else "help"
         store_link = f'<a href="{esc(store_url)}">App Store</a>' if store_url else ''
-        body=f'<article>{body}<nav class="directory-support" aria-label="{esc(a["name"])} {nav_label}">{store_link}<a href="{esc(a["support"])}">Support</a><a href="{esc(a["privacy"])}">Privacy</a></nav></article>'
+        guide_link = f'<a href="{esc(a["guide"])}">{esc(a["guide_label"])}</a>' if a.get('guide') else ''
+        body=f'<article>{body}<nav class="directory-support" aria-label="{esc(a["name"])} {nav_label}">{store_link}<a href="{esc(a["support"])}">Support</a><a href="{esc(a["privacy"])}">Privacy</a>{guide_link}</nav></article>'
     return body
 
 def navigation(data):
@@ -105,11 +116,28 @@ def main():
     changed=[]
     for p in dict.fromkeys(paths):
         if render_file(p,data):changed.append(str(p))
-    sm=ROOT/'sitemap.xml';ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);tree=ET.parse(sm);rt=tree.getroot();existing={u.find('{'+ns+'}loc').text for u in rt}
-    for url in ['/apps/',data['services_url'],*[a['url'] for a in data['apps']]]:
-        full='https://prodottopeak.com'+url
-        if full not in existing:
-            u=ET.SubElement(rt,'{'+ns+'}url');ET.SubElement(u,'{'+ns+'}loc').text=full;ET.SubElement(u,'{'+ns+'}lastmod').text=datetime.date.today().isoformat();existing.add(full)
+    sm=ROOT/'sitemap.xml';ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);tree=ET.parse(sm);rt=tree.getroot()
+    tag = '{'+ns+'}'
+    existing = {entry.find(tag+'loc').text: entry for entry in rt}
+    paths = {'/apps/': None, data['services_url']: None}
+    for app in data['apps']:
+        paths[app['url']] = app.get('last_modified')
+        if app.get('guide'):
+            paths[app['guide']] = app.get('last_modified')
+        for locale_url in app.get('localized_urls', []):
+            paths[locale_url] = app.get('last_modified')
+    for url, changed_on in paths.items():
+        full = 'https://prodottopeak.com' + url
+        entry = existing.get(full)
+        if entry is None:
+            entry = ET.SubElement(rt, tag+'url')
+            ET.SubElement(entry, tag+'loc').text = full
+            changed_on = changed_on or datetime.date.today().isoformat()
+        if changed_on:
+            date = entry.find(tag+'lastmod')
+            if date is None:
+                date = ET.SubElement(entry, tag+'lastmod')
+            date.text = changed_on
     ET.indent(tree,space='  ');new=ET.tostring(rt,encoding='unicode');new="<?xml version='1.0' encoding='utf-8'?>\n"+new+'\n'
     if sm.read_text()!=new:sm.write_text(new);changed.append(str(sm))
     print(json.dumps({'apps':len(data['apps']),'featured':sum(a.get('featured',False) for a in data['apps']),'changed':changed},indent=2))
