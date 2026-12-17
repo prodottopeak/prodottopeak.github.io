@@ -4,7 +4,7 @@ The studio homepage, app directory, service page and Keli website are served by 
 
 ## One app catalogue
 
-Edit `content/studio.json` to add an app, change its launch status or select the homepage features. Set `featured: true` for **at most four apps**. Every app appears in `/apps/`, including its support and privacy links. The directory is the place for the catalogue to grow; the homepage and shared footer remain bounded.
+Edit `content/studio.json` to add an app, change its launch status or select the homepage features. Set `featured: true` for **at most five apps**. Every app appears in `/apps/`, including its support and privacy links. The directory is the place for the catalogue to grow; the homepage and shared footer remain bounded.
 
 Each entry has an ID, name, canonical path, category, tagline, status (`available` or `coming_soon`), artwork path, website repository and directory, support and privacy paths. Artwork should come from the product. Existing apps retain their own colours; additional apps get a neutral card unless a deliberate visual treatment is added.
 

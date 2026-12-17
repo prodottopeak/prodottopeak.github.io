@@ -12,13 +12,13 @@ class CatalogueTests(unittest.TestCase):
    app=copy.deepcopy(self.data['apps'][0]);app.update(id=f'future-{n}',name=f'Future {n}',url=f'/future-{n}/',featured=False);app.pop('guide',None);self.data['apps'].append(app)
   studio.validate(self.data)
   self.assertEqual(len(self.data['apps']),expected_count)
-  self.assertEqual(sum(a.get('featured', False) for a in self.data['apps']),4)
+  self.assertEqual(sum(a.get('featured', False) for a in self.data['apps']),5)
   self.assertEqual(studio.navigation(self.data),original)
   self.assertEqual(''.join(studio.card(a,True) for a in self.data['apps']).count('<article>'),expected_count)
- def test_rejects_duplicate_id_and_fifth_feature(self):
+ def test_rejects_duplicate_id_and_sixth_feature(self):
   self.data['apps'].append(copy.deepcopy(self.data['apps'][0]))
   with self.assertRaises(ValueError):studio.validate(self.data)
-  self.data['apps'][-1]['id']='fifth'
+  self.data['apps'][-1]['id']='sixth'
   with self.assertRaises(ValueError):studio.validate(self.data)
  def test_rejects_unsafe_path(self):
   self.data['apps'][0]['url']='//example.com'
@@ -28,6 +28,14 @@ class CatalogueTests(unittest.TestCase):
    page=Path(directory)/'index.html';legal='<main><h1>Privacy</h1><p>Original policy text.</p></main>'
    page.write_text('<html><link rel="canonical" href="https://prodottopeak.com/keli/privacy/"><body>'+legal+'</body></html>')
    self.assertTrue(studio.render_file(page,self.data));result=page.read_text();self.assertIn(legal,result);self.assertIn('/assets/studio-footer.css',result);self.assertLess(result.index('/assets/studio-footer.css'),result.index('<body>'));self.assertEqual(result.count('class="pp-studio"'),1);self.assertFalse(studio.render_file(page,self.data))
+ def test_portfolio(self):
+  for app in self.data['apps']:
+   self.assertTrue((ROOT/app['art'].lstrip('/')).is_file())
+   self.assertTrue(app['platforms'])
+   html=studio.card(app,True)
+   self.assertIn('card-platforms',html)
+   self.assertEqual('apps.apple.com' in html,app['status']=='available')
+   self.assertEqual('Coming soon' in html,app['status']=='coming_soon')
  def test_beeper_store_links(self):
   app=next(a for a in self.data['apps'] if a['id']=='beeper')
   studio.validate(self.data)
