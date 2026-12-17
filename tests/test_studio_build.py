@@ -9,7 +9,7 @@ class CatalogueTests(unittest.TestCase):
   future_count=6
   expected_count=len(self.data['apps'])+future_count
   for n in range(future_count):
-   app=copy.deepcopy(self.data['apps'][0]);app.update(id=f'future-{n}',name=f'Future {n}',url=f'/future-{n}/',featured=False);self.data['apps'].append(app)
+   app=copy.deepcopy(self.data['apps'][0]);app.update(id=f'future-{n}',name=f'Future {n}',url=f'/future-{n}/',featured=False);app.pop('guide',None);self.data['apps'].append(app)
   studio.validate(self.data)
   self.assertEqual(len(self.data['apps']),expected_count)
   self.assertEqual(sum(a.get('featured', False) for a in self.data['apps']),4)
@@ -28,6 +28,16 @@ class CatalogueTests(unittest.TestCase):
    page=Path(directory)/'index.html';legal='<main><h1>Privacy</h1><p>Original policy text.</p></main>'
    page.write_text('<html><link rel="canonical" href="https://prodottopeak.com/keli/privacy/"><body>'+legal+'</body></html>')
    self.assertTrue(studio.render_file(page,self.data));result=page.read_text();self.assertIn(legal,result);self.assertIn('/assets/studio-footer.css',result);self.assertLess(result.index('/assets/studio-footer.css'),result.index('<body>'));self.assertEqual(result.count('class="pp-studio"'),1);self.assertFalse(studio.render_file(page,self.data))
+ def test_beeper_store_links(self):
+  app=next(a for a in self.data['apps'] if a['id']=='beeper')
+  studio.validate(self.data)
+  html=studio.card(app,directory=True)
+  for key in ('google_play_url','app_store_url','guide'):
+   self.assertIn(app[key],html)
+  app['status']='coming_soon'
+  self.assertNotIn(app['google_play_url'],studio.card(app,directory=True))
+  app['google_play_url']='https://play.google.com.example.org/'
+  with self.assertRaises(ValueError):studio.validate(self.data)
  def test_card_escapes_text(self):
   a=self.data['apps'][0];a['name']='<script>unsafe</script>'
   self.assertNotIn('<script>',studio.card(a));self.assertIn('&lt;script&gt;',studio.card(a))

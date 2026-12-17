@@ -20,6 +20,8 @@ def validate(data):
         if app['status'] not in ['available','coming_soon']:raise ValueError('Invalid launch status')
         if 'app_store_url' in app and not re.fullmatch(r'https://apps[.]apple[.]com/app/id[0-9]+', app['app_store_url']):
             raise ValueError('Invalid App Store URL')
+        if 'google_play_url' in app and not re.fullmatch(r'https://play[.]google[.]com/store/apps/details[?]id=[a-zA-Z0-9_.]+', app['google_play_url']):
+            raise ValueError('Invalid Google Play URL')
         for key in ['url','art','support','privacy']:
             if not app[key].startswith('/') or app[key].startswith('//') or '..' in app[key]:raise ValueError(f'Invalid local URL: {key}')
         if 'guide' in app:
@@ -47,8 +49,11 @@ def card(a,directory=False):
     body=f'''<a class="app-card {esc(a['id'])}-card" href="{esc(a['url'])}" aria-labelledby="{esc(a['id'])}-name {esc(a['id'])}-job"{description}><div class="card-art {esc(a['id'])}-art" aria-hidden="true"><img src="{esc(a['art'])}" width="160" height="150" alt=""></div><div class="card-copy"><p class="card-kind">{esc(a['category'])}{soon}</p><h3 id="{esc(a['id'])}-name">{esc(a['name'])}</h3><p class="card-job" id="{esc(a['id'])}-job">{esc(a['tagline'])}</p>{platform_line}<span class="card-link">Explore {esc(a['name'])}<span aria-hidden="true">↗</span></span></div></a>'''
     if directory:
         store_url = a.get('app_store_url') if a['status'] == 'available' else None
-        nav_label = "links" if store_url else "help"
+        play_url = a.get('google_play_url') if a['status'] == 'available' else None
+        nav_label = "links" if store_url or play_url else "help"
         store_link = f'<a href="{esc(store_url)}">App Store</a>' if store_url else ''
+        if play_url:
+            store_link += f'<a href="{esc(play_url)}">Google Play</a>'
         guide_link = f'<a href="{esc(a["guide"])}">{esc(a["guide_label"])}</a>' if a.get('guide') else ''
         body=f'<article>{body}<nav class="directory-support" aria-label="{esc(a["name"])} {nav_label}">{store_link}<a href="{esc(a["support"])}">Support</a><a href="{esc(a["privacy"])}">Privacy</a>{guide_link}</nav></article>'
     return body
