@@ -28,3 +28,7 @@ HTML is generated at build time: no client-side fetch, JavaScript dependency, se
 Review the generated diffs and push the affected website repositories. GitHub Pages deploys each repository. Deploy the studio first when adding shared asset paths, then product repositories. Adding an app to the existing fixed navigation only changes this studio's catalogue/directory; old app repositories normally have no diff. The builder never commits or publishes implicitly.
 
 Keep canonical URLs, Google verification files, `robots.txt` and `app-ads.txt`. Native app repositories are unrelated to this website build.
+
+## Live website audit
+
+[Live website audit](https://github.com/prodottopeak/prodottopeak.github.io/actions/workflows/site-health.yml) checks the published site every day at 04:17 UTC. Run it manually in Actions after a release or with `python3 -B scripts/audit-live.py`. It reads public pages, the sitemap, robots, site assets and store links without credentials. A failure identifies URLs to inspect. A successful crawl only establishes reachability and page checks. Confirm actual search coverage in Search Console.
