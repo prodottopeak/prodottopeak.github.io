@@ -22,3 +22,6 @@
 @media(max-width:1000px){.card-art{--art-frame:94px}}
 @media(max-width:700px){.card-art{--art-frame:84px}}
 @media(max-width:380px){.app-card{grid-template-columns:84px 1fr}.card-art{--art-frame:64px}.card-copy{padding:14px 12px 14px 4px}}
+.meditation-card{background:#dcece3;color:#123e34}
+.catalogue-more{margin-top:16px}
+.catalogue-more a{display:inline-block;padding-block:10px;font-weight:700}

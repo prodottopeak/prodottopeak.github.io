@@ -1,17 +1,19 @@
 # Prodotto Peak website
 
-The studio homepage, app directory, service page and Keli website are served by GitHub Pages at https://prodottopeak.com/. Beeper, PhoneAware and Progress Pebble use sibling GitHub Pages project repositories on the same domain.
+The studio homepage, app directory, service page and the Keli, Darts Scorekeeper and Scroll Within websites are served by GitHub Pages at https://prodottopeak.com/. Beeper, PhoneAware and Progress Pebble use sibling GitHub Pages project repositories on the same domain.
 
 ## One app catalogue
 
 Edit `content/studio.json` to add an app, change its launch status or select the homepage features. Set `featured: true` for **at most five apps**. Every app appears in `/apps/`, including its support and privacy links. The directory is the place for the catalogue to grow; the homepage and shared footer remain bounded.
 
+An available app needs a verified store link. List only released platforms. The homepage also links the last available unfeatured entry in one line. Update catalogue_modified when changing studio pages and last_modified for significant product or guide changes.
+
 Each entry has an ID, name, canonical path, category, tagline, status (`available` or `coming_soon`), artwork path, website repository and directory, support and privacy paths. Artwork should come from the product. Existing apps retain their own colours; additional apps get a neutral card unless a deliberate visual treatment is added.
 
-With the website repositories checked out beside this one, run:
+Run the builder without flags for studio pages. Use the optional --all-sites flag only with sibling production checkouts, since it can rewrite their shared navigation.
 
 ```sh
-python3 scripts/build-studio.py --all-sites
+python3 scripts/build-studio.py
 python3 -m unittest discover -s tests -v
 ```
 

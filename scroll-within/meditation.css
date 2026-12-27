@@ -1,0 +1,60 @@
+:root {
+  --ink: #143b33;
+  --jade: #086950;
+  --paper: #f7f6f0;
+  --rule: #bdd2c9;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p { margin: 0 }
+a { color: inherit; text-underline-offset: .22em }
+a:focus-visible { outline: 3px solid #b65323; outline-offset: 4px }
+img { display: block; max-width: 100%; height: auto }
+.wrap { width: min(1110px, 90%); margin-inline: auto }
+.skip { position: absolute; top: -5rem; padding: 10px; background: var(--paper) }
+.skip:focus { top: 0 }
+header, nav, .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.35rem }
+header { padding: .8rem 0; justify-content: space-between; border-bottom: 1px solid var(--rule) }
+nav { font-size: .9rem }
+nav a, .brand { display: inline-flex; align-items: center; min-height: 44px }
+.brand { font: bold 1.35rem Georgia, serif; text-decoration: none; gap: .6rem }
+.brand img { border-radius: 23% }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.045em; line-height: 1.07 }
+h1 { font-size: clamp(2.6rem, 7.3vw, 5.75rem); margin-block: .2em .3em }
+h1 em { color: var(--jade) }
+h2 { font-size: clamp(2.2rem, 4.5vw, 3.6rem) }
+h3 { font-size: clamp(1.55rem, 2.6vw, 2.1rem); margin-top: 1em }
+h2 + p, h3 + p, p + p { margin-top: .8rem }
+.hero, .offer { display: grid; grid-template-columns: 1.2fr 1fr; gap: 5%; align-items: center; padding-block: clamp(2.5rem, 6vw, 5rem) }
+.eyebrow { font-weight: 650; color: var(--jade); letter-spacing: .03em }
+.intro { font-size: clamp(1.1rem, 1.6vw, 1.3rem); max-width: 39ch }
+.download { display: inline-flex; gap: .8em; align-items: center; min-height: 48px; margin-top: 1.5rem; padding: .85em 1.25em; background: var(--ink); color: white; font-weight: 650; border-radius: 2rem; text-decoration: none; line-height: 1.35 }
+.download:hover { background: var(--jade) }
+.note { font-size: .84rem; margin-top: .8rem }
+.preview { background: #e2eee6; border-radius: 2rem; overflow: hidden; width: 100%; max-width: 354px; margin-inline: auto }
+.preview img { width: 100%; margin-top: -44% }
+.practices { background: #e5eee7; padding-block: clamp(2.5rem, 6vw, 5rem) }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.5%; margin-top: 2.5rem }
+.gallery img { width: 100%; border-radius: 1.2rem }
+.offer { align-items: start; grid-template-columns: 2fr 3fr }
+footer { padding-bottom: 2rem }
+.help { max-width: 42rem; padding-block: 3.5rem }
+.help h1 { font-size: clamp(2.3rem, 7vw, 4rem) }
+.help h2 { font-size: 1.65rem; margin-top: 1.4em }
+.help a { overflow-wrap: anywhere }
+@media (max-width: 760px) {
+  header { gap: .4rem }
+  nav { gap: 0 .9rem; font-size: .83rem }
+  .hero, .offer, .gallery { grid-template-columns: 1fr; gap: 2rem }
+  .hero h1 { font-size: clamp(2.7rem, 12vw, 4.5rem) }
+  .preview { max-width: 330px }
+  .gallery article { display: flow-root }
+  .gallery img { width: 38%; float: right; margin-left: 5% }
+  h3 { margin-top: .25rem }
+}
+@media (max-width: 420px) {
+  .gallery img { width: min(80%, 248px); float: none; margin: auto auto 1.4rem }
+  .download { font-size: .9rem }
+}

@@ -6,6 +6,8 @@ Does not commit, push, change native apps, or send any external requests.
 from pathlib import Path
 import argparse,base64,hashlib,html,json,re,datetime,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
+ORIGIN='https://prodottopeak.com'
+CHECKOUTS={'beeper':'Beeper','phoneaware':'PhoneAware','pebble':'Pebble'}
 START='<!-- STUDIO:START -->'; END='<!-- STUDIO:END -->'
 def esc(s):return html.escape(s,quote=True)
 def block(s,key,value):
@@ -14,10 +16,14 @@ def block(s,key,value):
     return re.sub(pattern,lambda _:f'<!-- {key}:START -->{value}<!-- {key}:END -->',s,flags=re.S)
 def validate(data):
     ids=set()
+    if data.get('catalogue_modified'):
+        datetime.date.fromisoformat(data['catalogue_modified'])
     for app in data['apps']:
         if app['id'] in ids or not re.fullmatch('[a-z0-9-]+',app['id']):raise ValueError('Invalid or duplicate app id')
         ids.add(app['id'])
         if app['status'] not in ['available','coming_soon']:raise ValueError('Invalid launch status')
+        if app['status']=='available' and not (app.get('app_store_url') or app.get('google_play_url')):
+            raise ValueError('A released app needs a store destination')
         if 'app_store_url' in app and not re.fullmatch(r'https://apps[.]apple[.]com/app/id[0-9]+', app['app_store_url']):
             raise ValueError('Invalid App Store URL')
         if 'google_play_url' in app and not re.fullmatch(r'https://play[.]google[.]com/store/apps/details[?]id=[a-zA-Z0-9_.]+', app['google_play_url']):
@@ -51,9 +57,10 @@ def card(a,directory=False):
         store_url = a.get('app_store_url') if a['status'] == 'available' else None
         play_url = a.get('google_play_url') if a['status'] == 'available' else None
         nav_label = "links" if store_url or play_url else "help"
-        store_link = f'<a href="{esc(store_url)}">App Store</a>' if store_url else ''
+        label = 'Mac App Store' if platforms == ['Mac'] else 'App Store'
+        store_link = f'<a href="{esc(store_url)}" aria-label="{label} for {esc(a["name"])}">{label}</a>' if store_url else ''
         if play_url:
-            store_link += f'<a href="{esc(play_url)}">Google Play</a>'
+            store_link += f'<a href="{esc(play_url)}" aria-label="Google Play for {esc(a["name"])}">Google Play</a>'
         guide_link = f'<a href="{esc(a["guide"])}">{esc(a["guide_label"])}</a>' if a.get('guide') else ''
         body=f'<article>{body}<nav class="directory-support" aria-label="{esc(a["name"])} {nav_label}">{store_link}<a href="{esc(a["support"])}">Support</a><a href="{esc(a["privacy"])}">Privacy</a>{guide_link}</nav></article>'
     return body
@@ -67,7 +74,9 @@ def sync_schema(s,data,home=False,featured=False):
     if not m:return s
     d=json.loads(m.group(1)); graph=d.get('@graph',[])
     if home:
-        graph[:]=[x for x in graph if x.get('@type')!='ItemList']
+        graph[:]=[x for x in graph if x.get('@type') not in ('ItemList','WebSite')]
+        if featured:
+            graph.append({'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/', 'name':data['name'],'publisher':{'@id':ORIGIN+'/#studio'}})
         graph.append({'@type':'ItemList','name':'Apps by Prodotto Peak','itemListElement':[{'@type':'ListItem','position':i+1,'name':a['name'],'url':'https://prodottopeak.com'+a['url']} for i,a in enumerate([a for a in data['apps'] if not featured or a.get('featured')])]})
     text=json.dumps(d,ensure_ascii=False,separators=(',',':'))
     oldhash=base64.b64encode(hashlib.sha256(m.group(1).encode()).digest()).decode();newhash=base64.b64encode(hashlib.sha256(text.encode()).digest()).decode()
@@ -81,11 +90,16 @@ def render_file(path,data,is_root=False):
         if app:
             legal=f'<footer class="pp-legal-footer"><a class="brand" href="{esc(app["url"])}">{esc(app["name"])}</a><nav aria-label="Support"><a href="{esc(app["support"])}">Support</a><a href="{esc(app["privacy"])}">Privacy</a></nav></footer>'
             s=s.replace('</body>',legal+'</body>')
-    if path==ROOT/'index.html':s=block(s,'APPS','\n'.join(card(a) for a in data['apps'] if a.get('featured')));s=sync_schema(s,data,True,True)
+    if path==ROOT/'index.html':
+        s=block(s,'APPS','\n'.join(card(a) for a in data['apps'] if a.get('featured')))
+        more=next((a for a in reversed(data['apps']) if not a.get('featured') and a['status']=='available'),None)
+        link=f'<p class="catalogue-more">Also available · <a href="{esc(more["url"])}">{esc(more["name"])}</a> — {esc(more["tagline"])}</p>' if more else ''
+        s=block(s,'MORE',link)
+        s=sync_schema(s,data,True,True)
     if path==ROOT/'apps/index.html':s=block(s,'DIRECTORY','\n'.join(card(a,True) for a in data['apps']));s=sync_schema(s,data,True)
     if '<!-- PROOF:START -->' in s:
         links=', '.join(f'<a href="{esc(a["url"])}">{esc(a["name"])}</a>' for a in data['apps'] if a.get('featured'))
-        s=block(s,'PROOF',f'<p>Our own apps include {links}. You can see which are available in <a href="/apps/">our app directory</a>.</p>')
+        s=block(s,'PROOF',f'<p>Our own apps include {links}. <a href="/apps/">Explore all our apps and downloads</a>.</p>')
     if START in s:s=block(s,'STUDIO',navigation(data).removeprefix(START).removesuffix(END))
     elif re.search(r'<div class="studio">.*?</div>',s,re.S):s=re.sub(r'<div class="studio">.*?</div>',lambda _:navigation(data),s,flags=re.S)
     elif '</footer>' in s:
@@ -113,7 +127,9 @@ def main():
     data=json.loads((ROOT/'content/studio.json').read_text());validate(data)
     paths=[ROOT/'index.html',ROOT/'apps/index.html',ROOT/'app-development/index.html']
     for app in data['apps']:
-        repo=ROOT.parent/app['repo']
+        repo=ROOT if app['repo']=='prodottopeak.github.io' else ROOT.parent/app['repo']
+        if repo!=ROOT and not repo.is_dir() and app['repo'] in CHECKOUTS:
+            repo=ROOT.parent/CHECKOUTS[app['repo']]
         if repo!=ROOT and not args.all_sites:continue
         site=repo/app['site_dir']
         if not site.is_dir():raise SystemExit(f'Missing website checkout: {site}')
@@ -124,9 +140,11 @@ def main():
     sm=ROOT/'sitemap.xml';ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);tree=ET.parse(sm);rt=tree.getroot()
     tag = '{'+ns+'}'
     existing = {entry.find(tag+'loc').text: entry for entry in rt}
-    paths = {'/apps/': None, data['services_url']: None}
+    paths = dict.fromkeys(('/', '/apps/', data['services_url']), data.get('catalogue_modified'))
     for app in data['apps']:
         paths[app['url']] = app.get('last_modified')
+        paths[app['support']] = None
+        paths[app['privacy']] = None
         if app.get('guide'):
             paths[app['guide']] = app.get('last_modified')
         for locale_url in app.get('localized_urls', []):
@@ -137,7 +155,6 @@ def main():
         if entry is None:
             entry = ET.SubElement(rt, tag+'url')
             ET.SubElement(entry, tag+'loc').text = full
-            changed_on = changed_on or datetime.date.today().isoformat()
         if changed_on:
             date = entry.find(tag+'lastmod')
             if date is None:
