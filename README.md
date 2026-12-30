@@ -23,6 +23,12 @@ The fixed studio footer lives in the builder's `navigation()` function. Its shar
 
 HTML is generated at build time: no client-side fetch, JavaScript dependency, server, framework or package installation is needed for navigation or indexing. A second build produces no changes. Without `--all-sites`, the command updates only this checkout.
 
+## Scorekeeper languages
+
+`content/scorekeeper.json` maps each App Store localization to a product and help pair. Four English listings share the default pages. Preserve the regional Spanish and Portuguese variants and both Chinese scripts. The first release of these pages uses public listing copy and the menu labels in the app’s String Catalog. Check the labels again when changing purchase restoration.
+
+Edit the long-form English, German and Dutch product pages outside the marked regions. The builder generates their language links, all other localized products and all support pages. Keep `localized_urls` in `content/studio.json` in sync. Run the standard build and tests above. The default pages offer a matching browser language locally. All links work without JavaScript and switching preserves the product or support destination.
+
 ## Publishing
 
 Review the generated diffs and push the affected website repositories. GitHub Pages deploys each repository. Deploy the studio first when adding shared asset paths, then product repositories. Adding an app to the existing fixed navigation only changes this studio's catalogue/directory; old app repositories normally have no diff. The builder never commits or publishes implicitly.

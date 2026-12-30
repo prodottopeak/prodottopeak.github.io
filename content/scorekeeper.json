@@ -1,0 +1,488 @@
+{
+  "en": {
+    "stores": [
+      "en-AU",
+      "en-CA",
+      "en-GB",
+      "en-US"
+    ],
+    "slug": "",
+    "native": "English",
+    "language": "Language",
+    "suggest": "View in English",
+    "privacy": "Privacy",
+    "support": "Support",
+    "what": "What to include",
+    "details": "Tell us which device and operating system you use, the game mode and what happened. When reporting a scoring issue, include the sequence of throws. Leave out personal details.",
+    "restore": "If you bought Pro, use the same Apple Account you used for your purchase. Open the following menu in Scorekeeper.",
+    "settings": "Settings",
+    "purchases": "Restore purchases",
+    "price": "Pro is available to buy when the app shows a price."
+  },
+  "de-DE": {
+    "stores": [
+      "de-DE"
+    ],
+    "slug": "de",
+    "native": "Deutsch",
+    "language": "Sprache",
+    "suggest": "Auf Deutsch öffnen",
+    "privacy": "Datenschutz",
+    "support": "Hilfe",
+    "what": "So können wir dir helfen",
+    "details": "Schreib uns, welches Gerät, welche Systemversion und welchen Spielmodus du nutzt. Bei einem Zählfehler hilft uns die Reihenfolge der Würfe. Lass persönliche Angaben bitte weg.",
+    "restore": "Wenn du Pro schon gekauft hast, melde dich mit demselben Apple Account an wie beim Kauf. Öffne dann in Scorekeeper den folgenden Menüpunkt.",
+    "settings": "Einstellungen",
+    "purchases": "Käufe wiederherstellen",
+    "price": "Sobald in der App ein Preis angezeigt wird, kannst du Pro kaufen."
+  },
+  "fr-FR": {
+    "stores": [
+      "fr-FR"
+    ],
+    "slug": "fr",
+    "native": "Français",
+    "language": "Langue",
+    "suggest": "Voir en français",
+    "privacy": "Confidentialité",
+    "support": "Assistance",
+    "what": "Comment décrire le problème",
+    "details": "Précisez votre appareil, la version du système, le mode de jeu et ce qui s’est passé. Pour une erreur de score, indiquez l’ordre des lancers. Évitez les informations personnelles.",
+    "restore": "Si vous avez déjà acheté Pro, utilisez le même compte Apple que lors de l’achat. Dans Scorekeeper, suivez ce chemin.",
+    "settings": "Réglages",
+    "purchases": "Restaurer les achats",
+    "price": "Vous pouvez acheter Pro dès qu’un prix s’affiche dans l’app.",
+    "product": {
+      "title": "À vous de jouer",
+      "cta": "Voir sur l’App Store",
+      "free": "Jeu gratuit",
+      "name": "Fléchettes 501 & Cricket",
+      "intro": "Une partie à la maison ou une soirée fléchettes au bar ? Scorekeeper tient le score sur un seul appareil. Jouez au 301, au 501 ou au Cricket. Saisissez le total de la volée, chaque fléchette ou touchez la cible à l’écran. Consultez les suggestions de finition et corrigez une volée précédente sans recommencer.",
+      "limits": "Jouez gratuitement jusqu’à trois au 301, au 501 et au Cricket standard, ou à deux au Cut-Throat Cricket. Essayez un tournoi à quatre, Around the Clock, Bob’s 27 ou un adversaire local. Retrouvez vos dix dernières parties enregistrées avec les statistiques essentielles.",
+      "pro": "Un achat unique débloque Scorekeeper Pro à vie, avec le Partage familial. Jouez jusqu’à huit dans les modes compatibles, personnalisez le départ X01 et débloquez tous les jeux de groupe. Organisez des tournois et des ligues jusqu’à 16 joueurs. Conservez un historique illimité, suivez votre réussite sur les doubles et visualisez vos zones d’impact.",
+      "offline": "Le jeu fonctionne hors ligne, sans publicité, compte ni abonnement."
+    }
+  },
+  "nl-NL": {
+    "stores": [
+      "nl-NL"
+    ],
+    "slug": "nl",
+    "native": "Nederlands",
+    "language": "Taal",
+    "suggest": "Bekijk in het Nederlands",
+    "privacy": "Privacy",
+    "support": "Ondersteuning",
+    "what": "Wat zet je in je bericht?",
+    "details": "Vermeld je apparaat, de systeemversie, de spelvorm en wat er gebeurde. Ging het tellen mis? Geef dan ook de volgorde van de worpen door. Laat persoonsgegevens weg.",
+    "restore": "Heb je Pro al gekocht? Gebruik dezelfde Apple Account als bij de aankoop. Ga in Scorekeeper naar het volgende menu.",
+    "settings": "Instellingen",
+    "purchases": "Aankopen herstellen",
+    "price": "Je kunt Pro kopen zodra er in de app een prijs staat."
+  },
+  "es-ES": {
+    "stores": [
+      "es-ES"
+    ],
+    "slug": "es",
+    "native": "Español (España)",
+    "language": "Idioma",
+    "suggest": "Ver en español",
+    "privacy": "Privacidad",
+    "support": "Soporte",
+    "what": "Qué incluir en el mensaje",
+    "details": "Indica el dispositivo, la versión del sistema, el modo de juego y qué ha pasado. Si hay un error de puntuación, detalla el orden de los lanzamientos. Omite los datos personales.",
+    "restore": "Si ya has comprado Pro, usa la misma cuenta de Apple que usaste al comprarlo. En Scorekeeper, sigue esta ruta.",
+    "settings": "Ajustes",
+    "purchases": "Restaurar compras",
+    "price": "Podrás comprar Pro cuando aparezca el precio en la app.",
+    "product": {
+      "title": "Te toca lanzar",
+      "cta": "Ver en el App Store",
+      "free": "Juego gratuito",
+      "name": "Contador de dardos 501/Cricket",
+      "intro": "¿Una partida en casa o una noche de dardos en el bar? Llevad la cuenta en un solo dispositivo. Jugad a 301, 501 o Cricket. Anotad el total de la tirada, cada dardo por separado o tocad la diana en pantalla. Consultad cómo cerrar y corregid una tirada anterior sin reiniciar la partida.",
+      "limits": "Gratis, hasta tres jugadores en 301, 501 y Cricket normal, y dos en Cricket Cut-Throat. Probad una copa eliminatoria para cuatro, el calentamiento Bob’s 27 o un rival local controlado por la app. Consultad vuestras últimas diez partidas guardadas y sus estadísticas básicas.",
+      "pro": "Con un pago único, Scorekeeper Pro es vuestro de por vida e incluye En familia. Reunid hasta ocho jugadores en los modos compatibles, personalizad el inicio de X01 y desbloquead todos los juegos de grupo. Montad eliminatorias o ligas de hasta 16 jugadores. Guardad todas las partidas y revisad el acierto en dobles y los mapas de impacto.",
+      "offline": "Todo funciona sin conexión, sin anuncios, cuentas ni suscripciones."
+    }
+  },
+  "es-MX": {
+    "stores": [
+      "es-MX"
+    ],
+    "slug": "es-mx",
+    "native": "Español (México)",
+    "language": "Idioma",
+    "suggest": "Ver en español de México",
+    "privacy": "Privacidad",
+    "support": "Soporte",
+    "what": "Qué incluir en tu correo",
+    "details": "Cuéntanos qué dispositivo, versión del sistema y modo de juego usas y qué pasó. Si se registró mal el puntaje, incluye el orden de los tiros. Evita compartir datos personales.",
+    "restore": "Si ya compraste Pro, usa la misma cuenta de Apple que usaste para la compra. En Scorekeeper, sigue esta ruta.",
+    "settings": "Configuración",
+    "purchases": "Restaurar compras",
+    "price": "Podrás comprar Pro cuando veas el precio en la app.",
+    "product": {
+      "title": "Es tu turno",
+      "cta": "Ver en App Store",
+      "free": "Juega gratis",
+      "name": "Anota dardos 501 y Cricket",
+      "intro": "¿Una reta con tus amigos? Lleva el puntaje de 301, 501 o Cricket en un solo dispositivo. Registra el total del turno, captura cada dardo o toca el tablero en pantalla. Checa las opciones de remate y corrige un turno anterior sin perder la partida.",
+      "limits": "Juega gratis con hasta tres personas en 301, 501 y Cricket estándar, o con dos en Cricket Cut-Throat. Organiza una eliminatoria de cuatro, calienta con Bob’s 27, juega Around the Clock o enfréntate a un bot local. Consulta tus últimas diez partidas guardadas y sus estadísticas básicas.",
+      "pro": "Con un solo pago, Scorekeeper Pro es tuyo de por vida e incluye Compartir en familia. Agrega hasta ocho jugadores en los modos compatibles, fija el puntaje inicial de X01 y desbloquea todos los juegos de fiesta. Arma torneos o ligas de hasta 16 participantes. Guarda todas tus partidas y revisa tus dobles y mapas de impacto.",
+      "offline": "Juega sin internet, sin anuncios, cuentas ni suscripciones."
+    }
+  },
+  "pt-BR": {
+    "stores": [
+      "pt-BR"
+    ],
+    "slug": "pt-br",
+    "native": "Português (Brasil)",
+    "language": "Idioma",
+    "suggest": "Ver em português do Brasil",
+    "privacy": "Privacidade",
+    "support": "Suporte",
+    "what": "O que incluir na mensagem",
+    "details": "Informe o aparelho, a versão do sistema, o modo de jogo e o que aconteceu. Se a pontuação estiver errada, inclua a sequência de arremessos. Não envie dados pessoais.",
+    "restore": "Se você já comprou o Pro, use a mesma Conta Apple usada na compra. No Scorekeeper, siga este caminho.",
+    "settings": "Configurações",
+    "purchases": "Restaurar compras",
+    "price": "Você pode comprar o Pro quando o preço aparecer no app.",
+    "product": {
+      "title": "Sua vez de jogar",
+      "cta": "Ver na App Store",
+      "free": "Jogue grátis",
+      "name": "Placar de Dardos 501/Cricket",
+      "intro": "Vai rolar uma partida com a turma? Marque os pontos em um só aparelho. Jogue 301, 501 ou Cricket. Lance o total da rodada, registre os dardos um por um ou toque no alvo da tela. Confira sugestões de saída e corrija uma rodada anterior sem reiniciar o jogo.",
+      "limits": "Jogue de graça com até três pessoas no 301, 501 ou Cricket padrão, ou em dupla no Cut-Throat Cricket. Organize um mata-mata de quatro, jogue Around the Clock, aqueça com Bob’s 27 ou enfrente um bot local. Consulte suas últimas dez partidas salvas com as estatísticas básicas.",
+      "pro": "Com uma compra, o Scorekeeper Pro é seu para sempre e inclui Compartilhamento Familiar. Jogue com até oito pessoas nos modos compatíveis, personalize o início do X01 e desbloqueie todos os jogos de festa. Monte torneios com até 16 jogadores, salve partidas sem limite e veja acertos nas duplas e mapas de arremesso.",
+      "offline": "Funciona offline, sem anúncios, contas ou assinaturas."
+    }
+  },
+  "pt-PT": {
+    "stores": [
+      "pt-PT"
+    ],
+    "slug": "pt-pt",
+    "native": "Português (Portugal)",
+    "language": "Idioma",
+    "suggest": "Ver em português de Portugal",
+    "privacy": "Privacidade",
+    "support": "Suporte",
+    "what": "O que incluir na mensagem",
+    "details": "Indique o dispositivo, a versão do sistema, o modo de jogo e o que aconteceu. Se a pontuação estiver errada, inclua a sequência de lançamentos. Não envie dados pessoais.",
+    "restore": "Se já comprou a versão Pro, use a mesma conta Apple que utilizou na compra. No Scorekeeper, siga este caminho.",
+    "settings": "Definições",
+    "purchases": "Restaurar compras",
+    "price": "Pode comprar a versão Pro assim que o preço aparecer na aplicação.",
+    "product": {
+      "title": "É a sua vez",
+      "cta": "Ver na App Store",
+      "free": "Jogar grátis",
+      "name": "Marcador de Dardos 501/Cricket",
+      "intro": "Uma partida em casa ou uma noite de dardos no café? Conte os pontos num só dispositivo. Jogue 301, 501 ou Cricket. Registe o total da jogada, cada dardo ou toque no alvo no ecrã. Consulte sugestões de fecho e corrija uma jogada anterior sem voltar ao início.",
+      "limits": "Jogue gratuitamente com até três pessoas em 301, 501 e Cricket normal, ou com duas em Cut-Throat Cricket. Experimente um torneio a eliminar para quatro, Around the Clock, Bob’s 27 ou um adversário local. Reveja as últimas dez partidas guardadas com estatísticas básicas.",
+      "pro": "Com um único pagamento, fica com o Scorekeeper Pro para sempre e pode usar a Partilha com a família. Jogue com até oito participantes nos modos compatíveis, escolha a pontuação inicial de X01 e desbloqueie todos os jogos de grupo. Organize torneios e ligas até 16 jogadores e consulte um histórico ilimitado, a precisão nos duplos e mapas de lançamentos.",
+      "offline": "Funciona offline, sem publicidade, contas nem subscrições."
+    }
+  },
+  "it": {
+    "stores": [
+      "it"
+    ],
+    "slug": "it",
+    "native": "Italiano",
+    "language": "Lingua",
+    "suggest": "Apri in italiano",
+    "privacy": "Privacy",
+    "support": "Supporto",
+    "what": "Cosa scrivere nel messaggio",
+    "details": "Indica il dispositivo, la versione del sistema, la modalità di gioco e cosa è successo. Per un errore di punteggio, specifica la sequenza dei tiri. Evita di inviare dati personali.",
+    "restore": "Se hai già acquistato Pro, usa lo stesso Apple Account dell’acquisto. In Scorekeeper segui questo percorso.",
+    "settings": "Impostazioni",
+    "purchases": "Ripristina acquisti",
+    "price": "Puoi acquistare Pro quando compare il prezzo nell’app.",
+    "product": {
+      "title": "Tocca a te",
+      "cta": "Vedi su App Store",
+      "free": "Gioca gratis",
+      "name": "Segnapunti Freccette 501",
+      "intro": "Una partita in casa o una serata al pub? Tieni il punteggio su un solo dispositivo. Gioca a 301, 501 o Cricket. Inserisci il totale del turno o le singole freccette, oppure tocca il bersaglio sullo schermo. Segui i suggerimenti di chiusura e correggi un turno precedente senza rifare la partita.",
+      "limits": "Gioca gratis fino a tre persone in 301, 501 e Cricket standard, oppure in due a Cut-Throat Cricket. Prova il torneo a eliminazione a quattro, Around the Clock, Bob’s 27 o un avversario locale. Ritrova le ultime dieci partite salvate con le statistiche essenziali.",
+      "pro": "Scorekeeper Pro si paga una volta sola e resta tuo, con In famiglia. Gioca fino a otto persone nelle modalità supportate, personalizza la partenza X01 e sblocca tutti i giochi di gruppo. Organizza tornei e gironi fino a 16, salva ogni partita e controlla doppi e mappe dei tiri.",
+      "offline": "Tutto funziona offline, senza pubblicità, account o abbonamenti."
+    }
+  },
+  "id": {
+    "stores": [
+      "id"
+    ],
+    "slug": "id",
+    "native": "Bahasa Indonesia",
+    "language": "Bahasa",
+    "suggest": "Buka dalam bahasa Indonesia",
+    "privacy": "Privasi",
+    "support": "Dukungan",
+    "what": "Informasi yang perlu disertakan",
+    "details": "Sebutkan perangkat, versi sistem, mode permainan, dan apa yang terjadi. Jika skor keliru, sertakan urutan lemparan. Jangan sertakan data pribadi.",
+    "restore": "Jika Anda sudah membeli Pro, gunakan Akun Apple yang sama seperti saat membeli. Di Scorekeeper, buka menu berikut.",
+    "settings": "Pengaturan",
+    "purchases": "Pulihkan pembelian",
+    "price": "Anda dapat membeli Pro saat harga muncul di aplikasi.",
+    "product": {
+      "title": "Giliran Anda",
+      "cta": "Lihat di App Store",
+      "free": "Main gratis",
+      "name": "Pencatat Skor Dart 501/Kriket",
+      "intro": "Main dart di rumah atau bareng teman? Catat skor di satu perangkat. Mainkan 301, 501 atau Kriket. Masukkan total giliran, catat tiap lemparan, atau ketuk papan di layar. Lihat saran penyelesaian dan perbaiki giliran sebelumnya tanpa mengulang pertandingan.",
+      "limits": "Main gratis hingga tiga pemain di 301, 501 dan Kriket standar, atau dua pemain di Cut-Throat. Coba turnamen gugur empat pemain, Around the Clock, Bob’s 27 atau bot lokal. Lihat statistik dasar dari sepuluh pertandingan terakhir yang tersimpan.",
+      "pro": "Sekali beli, Scorekeeper Pro bisa dipakai seumur hidup, termasuk Keluarga Berbagi. Main hingga delapan pemain di mode yang didukung, atur skor awal X01 dan buka semua gim pesta. Buat turnamen atau liga hingga 16 pemain. Simpan riwayat tanpa batas dan lihat akurasi double serta peta lemparan.",
+      "offline": "Permainan berjalan luring, tanpa iklan, akun, atau langganan."
+    }
+  },
+  "tr": {
+    "stores": [
+      "tr"
+    ],
+    "slug": "tr",
+    "native": "Türkçe",
+    "language": "Dil",
+    "suggest": "Türkçe görüntüle",
+    "privacy": "Gizlilik",
+    "support": "Destek",
+    "what": "Mesajınızda neler olmalı?",
+    "details": "Cihazınızı, sistem sürümünü, oyun modunu ve ne olduğunu belirtin. Puanlama hatası varsa atış sırasını da yazın. Kişisel bilgilerinizi paylaşmayın.",
+    "restore": "Pro’yu daha önce satın aldıysanız aynı Apple Hesabı ile giriş yapın. Scorekeeper’da şu adımları izleyin.",
+    "settings": "Ayarlar",
+    "purchases": "Satın almaları geri yükle",
+    "price": "Uygulamada fiyat göründüğünde Pro’yu satın alabilirsiniz.",
+    "product": {
+      "title": "Atış sırası sizde",
+      "cta": "App Store’da görüntüle",
+      "free": "Ücretsiz oyun",
+      "name": "Dart Skor Sayacı 501/Kriket",
+      "intro": "Evde birkaç el ya da arkadaşlarla dart gecesi? Skoru tek cihazda tutun. 301, 501 veya Kriket oynayın. Tur toplamını veya her oku girin ya da ekrandaki tahtaya dokunun. Bitiriş önerilerine bakın ve önceki bir turu maçı baştan başlatmadan düzeltin.",
+      "limits": "301, 501 ve standart Kriket en fazla üç, Cut-Throat Kriket iki kişiyle ücretsiz. Dört kişilik eleme kupasını, Around the Clock’u, Bob’s 27 ısınmasını veya yerel botu deneyin. Son 10 kayıtlı maçın temel istatistiklerini görün.",
+      "pro": "Scorekeeper Pro tek ödemeyle ömür boyu sizin olur ve Aile Paylaşımı dahildir. Desteklenen modlarda sekiz kişiye kadar oynayın, X01 başlangıcını özelleştirin ve tüm parti oyunlarını açın. 16 kişiye kadar kupa ve lig düzenleyin. Sınırsız geçmişi, çift isabet oranını ve atış haritalarını inceleyin.",
+      "offline": "Çevrimdışı oynayın. Reklam, hesap ve abonelik yok."
+    }
+  },
+  "ru": {
+    "stores": [
+      "ru"
+    ],
+    "slug": "ru",
+    "native": "Русский",
+    "language": "Язык",
+    "suggest": "Открыть на русском",
+    "privacy": "Конфиденциальность",
+    "support": "Поддержка",
+    "what": "Что указать в письме",
+    "details": "Укажите устройство, версию системы и режим игры. Опишите, что произошло. Если счёт неверный, добавьте последовательность бросков. Не указывайте личные данные.",
+    "restore": "Если вы уже купили Pro, войдите в тот же Аккаунт Apple, с которого совершили покупку. В Scorekeeper выберите следующие пункты.",
+    "settings": "Настройки",
+    "purchases": "Восстановить покупки",
+    "price": "Купить Pro можно, когда в приложении появится цена.",
+    "product": {
+      "title": "Ваш бросок",
+      "cta": "Открыть в App Store",
+      "free": "Бесплатная игра",
+      "name": "Счёт в дартсе 501/Крикет",
+      "intro": "Играете дома или собрались с друзьями у мишени? Ведите счёт на одном устройстве. Играйте в 301, 501 или Крикет. Введите сумму подхода, отмечайте отдельные броски или касайтесь мишени на экране. В X01 есть подсказки для завершения лега, а предыдущий подход можно исправить по ходу матча.",
+      "limits": "Бесплатно доступны 301, 501 и обычный Крикет до трёх игроков, Cut-Throat Cricket для двоих и кубок на выбывание для четверых. Попробуйте Around the Clock, разминку Bob’s 27 или игру с локальным ботом. Сохраняются десять последних матчей с базовой статистикой.",
+      "pro": "Scorekeeper Pro покупается один раз и остаётся с вами навсегда. Доступен Семейный доступ. В поддерживаемых режимах могут играть до восьми человек. Откройте настройку X01 и все игры для компании, проводите кубки и круговые турниры до 16 игроков. Храните полную историю и смотрите точность удвоений и карты попаданий.",
+      "offline": "Работает офлайн, без рекламы, аккаунтов и подписок."
+    }
+  },
+  "ar": {
+    "stores": [
+      "ar-SA"
+    ],
+    "slug": "ar",
+    "native": "العربية",
+    "language": "اللغة",
+    "suggest": "عرض بالعربية",
+    "privacy": "الخصوصية",
+    "support": "الدعم",
+    "what": "ما الذي نحتاج إلى معرفته؟",
+    "details": "اذكر نوع الجهاز وإصدار النظام ونمط اللعب وما حدث. إذا كان هناك خطأ في حساب النقاط، فأضف ترتيب الرميات. يرجى عدم إرسال بيانات شخصية.",
+    "restore": "إذا اشتريت Pro من قبل، فاستخدم حساب Apple نفسه الذي أجريت به عملية الشراء. اتبع المسار التالي في Scorekeeper.",
+    "settings": "الإعدادات",
+    "purchases": "استعادة المشتريات",
+    "price": "يمكنك شراء Pro عندما يظهر السعر في التطبيق.",
+    "product": {
+      "title": "حان دورك",
+      "cta": "عرض في App Store",
+      "free": "اللعب مجانًا",
+      "name": "عداد نقاط الدارتس 501 وكريكيت",
+      "intro": "ليلة دارتس مع الأصدقاء؟ سجّل النقاط على جهاز واحد والعب 301 أو 501 أو كريكيت. أدخل مجموع الجولة أو كل رمية على حدة أو المس اللوحة على الشاشة. شاهد اقتراحات إنهاء الجولة وصحّح رمية سابقة من دون إعادة المباراة.",
+      "limits": "العب مجانًا مع ما يصل إلى 3 لاعبين في 301 و501 وكريكيت العادي، أو لاعبين اثنين في كريكيت Cut-Throat. جرّب بطولة خروج مغلوب لأربعة، أو الإحماء مع Bob’s 27، أو منافسة خصم آلي محلي. راجع آخر 10 مباريات محفوظة مع الإحصاءات الأساسية.",
+      "pro": "اشترِ Scorekeeper Pro مرة واحدة واستخدمه مدى الحياة، مع المشاركة العائلية. العب مع ما يصل إلى 8 في الأنماط المدعومة، واختر نقاط بداية X01 مخصصة، وافتح كل ألعاب الحفلات. نظّم بطولات ودوريات لما يصل إلى 16 لاعبًا، واحفظ سجلًا غير محدود مع إحصاءات الرميات والخرائط الحرارية.",
+      "offline": "اللعب دون إنترنت، وبدون إعلانات أو حسابات أو اشتراكات."
+    }
+  },
+  "ja": {
+    "stores": [
+      "ja"
+    ],
+    "slug": "ja",
+    "native": "日本語",
+    "language": "言語",
+    "suggest": "日本語で表示",
+    "privacy": "プライバシー",
+    "support": "サポート",
+    "what": "お問い合わせの際に",
+    "details": "お使いの端末、OSのバージョン、ゲームモード、発生した問題をお知らせください。点数が合わない場合は、投げた順に得点をお書きください。個人情報の記載はお控えください。",
+    "restore": "すでにProを購入した方は、購入時と同じApple Accountでサインインし、Scorekeeperで次の順に選択してください。",
+    "settings": "設定",
+    "purchases": "購入を復元",
+    "price": "アプリに価格が表示されると、Proを購入できます。",
+    "product": {
+      "title": "あなたの番です",
+      "cta": "App Storeで見る",
+      "free": "無料で遊べる内容",
+      "name": "ダーツスコアラー 501・クリケット",
+      "intro": "家のボードでも、仲間と集まる夜でも、一台でダーツの点数をつけましょう。301、501、クリケットに対応。ラウンドの合計を入力する、1投ずつ記録する、画面のボードをタップする、好きな方法が選べます。上がり方のヒントを見たり、前のラウンドの入力ミスを対戦を続けたまま直したりできます。",
+      "limits": "301、501、標準クリケットは無料で3人まで、カットスロートは2人で遊べます。4人の勝ち抜き戦、Around the Clock、Bob’s 27、ローカルのボット対戦、直近10試合の基本データも無料です。",
+      "pro": "Proは一度の購入でずっと使え、ファミリー共有に対応します。対応モードで最大8人、X01の開始点やハンデの設定、パーティーゲーム全種、最大16人の勝ち抜き戦と総当たり戦が使えます。試合履歴を無制限に保存し、ダブル成功率や着弾ヒートマップも確認できます。",
+      "offline": "プレイはオフライン。広告、アカウント、サブスクリプションは不要です。"
+    }
+  },
+  "ko": {
+    "stores": [
+      "ko"
+    ],
+    "slug": "ko",
+    "native": "한국어",
+    "language": "언어",
+    "suggest": "한국어로 보기",
+    "privacy": "개인정보 처리방침",
+    "support": "지원",
+    "what": "문의할 때 알려 주세요",
+    "details": "기기, 운영 체제 버전, 게임 모드와 함께 어떤 문제가 있었는지 알려 주세요. 점수가 잘못 계산됐다면 던진 순서대로 점수를 적어 주세요. 개인 정보는 제외해 주세요.",
+    "restore": "이미 Pro를 구입했다면 구입할 때 사용한 Apple 계정으로 로그인하고 Scorekeeper에서 다음 메뉴를 선택하세요.",
+    "settings": "설정",
+    "purchases": "구매 복원",
+    "price": "앱에 가격이 표시되면 Pro를 구입할 수 있습니다.",
+    "product": {
+      "title": "던질 차례예요",
+      "cta": "App Store에서 보기",
+      "free": "무료로 즐기기",
+      "name": "다트 점수판 501·크리켓",
+      "intro": "집에서 한 게임을 하든 친구들과 모여 던지든, 기기 한 대로 점수를 관리해 보세요. 301, 501, 크리켓을 지원해요. 한 턴의 합계를 적거나, 한 발씩 입력하거나, 화면의 다트판을 터치할 수 있어요. 체크아웃 경로를 확인하고 이전 턴의 실수도 경기를 처음부터 다시 시작할 필요 없이 고칠 수 있어요.",
+      "limits": "무료로 301, 501, 기본 크리켓을 최대 3인, 컷스로트 크리켓을 2인으로 즐길 수 있어요. 4인 토너먼트, Around the Clock, Bob’s 27, 로컬 봇과 최근 10경기의 기본 통계도 제공해요.",
+      "pro": "Scorekeeper Pro는 한 번 구매하면 평생 이용할 수 있고 가족 공유를 지원해요. 지원 모드에서 최대 8인, 사용자 지정 X01과 핸디캡, 모든 파티 게임을 이용할 수 있어요. 최대 16인 토너먼트와 리그를 열고, 경기 기록을 무제한으로 저장하며 더블 성공률과 투구 히트맵도 확인하세요.",
+      "offline": "오프라인에서 플레이할 수 있고 광고, 계정, 구독이 필요 없어요."
+    }
+  },
+  "zh-Hans": {
+    "stores": [
+      "zh-Hans"
+    ],
+    "slug": "zh-hans",
+    "native": "简体中文",
+    "language": "语言",
+    "suggest": "查看简体中文版",
+    "privacy": "隐私政策",
+    "support": "支持",
+    "what": "来信时请说明",
+    "details": "请注明设备、系统版本和游戏模式，并描述遇到的问题。如果计分有误，请按投掷顺序列出每镖的得分。请勿提供个人信息。",
+    "restore": "如果你已购买 Pro，请用购买时的 Apple 账户登录，然后在 Scorekeeper 中依次选择以下选项。",
+    "settings": "设置",
+    "purchases": "恢复购买",
+    "price": "当应用中显示价格时，即可购买 Pro。",
+    "product": {
+      "title": "轮到你了",
+      "cta": "在 App Store 中查看",
+      "free": "免费玩法",
+      "name": "飞镖计分器 501/Cricket",
+      "intro": "无论在家投几轮，还是和朋友约场飞镖，一台设备就能记分。玩 301、501 或 Cricket，自由选择输入每轮总分、逐镖录入，或点按屏幕上的靶盘。查看收镖建议，发现早前记错也能随时改，比赛继续进行。",
+      "limits": "301、501 和标准 Cricket 免费支持最多 3 人，Cut-Throat Cricket 可供 2 人玩。免费体验 4 人淘汰赛、Around the Clock、Bob’s 27 和本地电脑对手，还能查看最近 10 场已保存比赛的基础数据。",
+      "pro": "一次购买 Scorekeeper Pro 即可永久使用，并支持家人共享。在适用模式中最多 8 人同玩，可自设 X01 起始分，解锁全部聚会玩法，举办最多 16 人的淘汰赛或循环赛。不限量保存比赛，还能查看双倍区命中率和落点热力图。",
+      "offline": "离线可玩，无广告，无需账号，无订阅。"
+    }
+  },
+  "zh-Hant": {
+    "stores": [
+      "zh-Hant"
+    ],
+    "slug": "zh-hant",
+    "native": "繁體中文",
+    "language": "語言",
+    "suggest": "查看繁體中文版",
+    "privacy": "隱私權政策",
+    "support": "支援服務",
+    "what": "來信時請說明",
+    "details": "請註明裝置、系統版本和遊戲模式，並描述遇到的問題。若計分有誤，請依投擲順序列出每一鏢的得分。請勿提供個人資料。",
+    "restore": "如果你已購買 Pro，請使用購買時的 Apple 帳號登入，然後在 Scorekeeper 中依序選取以下項目。",
+    "settings": "設定",
+    "purchases": "回復購買",
+    "price": "當 App 顯示價格時，即可購買 Pro。",
+    "product": {
+      "title": "輪到你了",
+      "cta": "在 App Store 中檢視",
+      "free": "免費玩法",
+      "name": "飛鏢計分器 501/Cricket",
+      "intro": "在家投幾輪，或和朋友約一場飛鏢，只要一部裝置就能記分。玩 301、501 或 Cricket 時，可輸入每輪總分、逐鏢記錄，或直接點選畫面上的鏢靶。查看收鏢建議，發現先前一輪記錯，也能直接修正，讓比賽繼續。",
+      "limits": "301、501 和標準 Cricket 可免費供最多 3 人玩，Cut-Throat Cricket 可供 2 人玩。也能免費開 4 人淘汰賽、玩 Around the Clock、用 Bob’s 27 熱身或挑戰本機電腦對手。最近 10 場已儲存的比賽也有基本統計可看。",
+      "pro": "Scorekeeper Pro 單次購買即可永久使用，並支援「家人共享」。支援的模式最多 8 人同樂，可自訂 X01 起始分，解鎖所有派對玩法，舉辦最多 16 人的淘汰賽及循環賽。比賽紀錄不限量，還能查看雙倍區命中率與落點熱圖。",
+      "offline": "可離線遊玩，無廣告、免帳號、免訂閱。"
+    }
+  },
+  "th": {
+    "stores": [
+      "th"
+    ],
+    "slug": "th",
+    "native": "ไทย",
+    "language": "ภาษา",
+    "suggest": "ดูเป็นภาษาไทย",
+    "privacy": "ความเป็นส่วนตัว",
+    "support": "ช่วยเหลือ",
+    "what": "ข้อมูลที่ควรระบุ",
+    "details": "ระบุอุปกรณ์ เวอร์ชันระบบ โหมดเกม และปัญหาที่พบ หากคะแนนผิด โปรดบอกลำดับการปาแต่ละครั้ง โดยไม่ต้องส่งข้อมูลส่วนตัว",
+    "restore": "หากซื้อ Pro แล้ว ให้ลงชื่อเข้าด้วยบัญชี Apple ที่ใช้ซื้อ จากนั้นเลือกเมนูต่อไปนี้ใน Scorekeeper",
+    "settings": "การตั้งค่า",
+    "purchases": "กู้คืนการซื้อ",
+    "price": "คุณซื้อ Pro ได้เมื่อราคาแสดงในแอป",
+    "product": {
+      "title": "ถึงตาคุณแล้ว",
+      "cta": "ดูใน App Store",
+      "free": "เล่นฟรี",
+      "name": "นับแต้มปาเป้า 501/คริกเก็ต",
+      "intro": "จะเล่นที่บ้านหรือรวมตัวกับเพื่อน ก็จดแต้มได้ในเครื่องเดียว เล่น 301, 501 หรือคริกเก็ต ใส่คะแนนรวมของรอบ บันทึกทีละลูก หรือแตะกระดานบนจอ ดูทางปิดเกมและแก้คะแนนรอบก่อนหน้าได้โดยไม่ต้องเริ่มใหม่",
+      "limits": "เล่นฟรีได้สูงสุด 3 คนใน 301, 501 และคริกเก็ตแบบปกติ หรือ 2 คนใน Cut-Throat ลองแข่งแบบแพ้คัดออก 4 คน เล่น Around the Clock ซ้อม Bob’s 27 หรือท้าบอทในเครื่อง ดูสถิติพื้นฐานของ 10 นัดล่าสุดที่บันทึกไว้",
+      "pro": "ซื้อ Scorekeeper Pro ครั้งเดียว ใช้ได้ตลอดชีพและแชร์กันในครอบครัวได้ เล่นสูงสุด 8 คนในโหมดที่รองรับ ปรับคะแนนเริ่ม X01 และปลดล็อกเกมปาร์ตี้ทั้งหมด จัดถ้วยหรือลีกได้สูงสุด 16 คน เก็บประวัติไม่จำกัดและดูความแม่นในการปาดับเบิลกับแผนที่จุดตก",
+      "offline": "เล่นออฟไลน์ได้ ไม่มีโฆษณา บัญชี หรือการสมัครสมาชิก"
+    }
+  },
+  "vi": {
+    "stores": [
+      "vi"
+    ],
+    "slug": "vi",
+    "native": "Tiếng Việt",
+    "language": "Ngôn ngữ",
+    "suggest": "Xem bằng tiếng Việt",
+    "privacy": "Quyền riêng tư",
+    "support": "Hỗ trợ",
+    "what": "Nội dung cần cung cấp",
+    "details": "Hãy cho biết thiết bị, phiên bản hệ điều hành, chế độ chơi và sự cố bạn gặp. Nếu điểm bị tính sai, hãy ghi rõ thứ tự các lượt ném. Đừng gửi thông tin cá nhân.",
+    "restore": "Nếu đã mua Pro, hãy đăng nhập bằng Tài khoản Apple dùng khi mua. Trong Scorekeeper, hãy chọn các mục sau.",
+    "settings": "Cài đặt",
+    "purchases": "Khôi phục giao dịch",
+    "price": "Bạn có thể mua Pro khi ứng dụng hiển thị giá.",
+    "product": {
+      "title": "Đến lượt bạn",
+      "cta": "Xem trên App Store",
+      "free": "Chơi miễn phí",
+      "name": "Tính điểm phi tiêu 501",
+      "intro": "Chơi ở nhà hay tụ họp cùng bạn bè, bạn chỉ cần một thiết bị để ghi điểm. Chơi 301, 501 hoặc Cricket. Nhập tổng điểm mỗi lượt, ghi từng phi tiêu hoặc chạm vào bảng trên màn hình. Xem gợi ý chốt điểm và sửa lượt trước mà không phải chơi lại từ đầu.",
+      "limits": "Chơi miễn phí tối đa 3 người ở 301, 501 và Cricket thường, hoặc 2 người ở Cut-Throat Cricket. Thử giải loại trực tiếp 4 người, Around the Clock, Bob’s 27 hoặc đấu với máy. Xem thống kê cơ bản của 10 trận đã lưu gần nhất.",
+      "pro": "Mua Scorekeeper Pro một lần để dùng trọn đời, có Chia sẻ trong gia đình. Chơi tối đa 8 người ở các chế độ hỗ trợ, tùy chỉnh điểm bắt đầu X01 và mở mọi trò chơi nhóm. Tổ chức giải hoặc đấu vòng tròn tối đa 16 người. Lưu lịch sử không giới hạn và xem tỷ lệ ném trúng ô đôi cùng bản đồ điểm rơi.",
+      "offline": "Chơi ngoại tuyến, không quảng cáo, tài khoản hay thuê bao."
+    }
+  }
+}

@@ -125,6 +125,8 @@ def render_file(path,data,is_root=False):
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--all-sites',action='store_true');args=ap.parse_args()
     data=json.loads((ROOT/'content/studio.json').read_text());validate(data)
+    from scorekeeper import build as build_scorekeeper
+    changed=build_scorekeeper(next(a for a in data['apps'] if a['id']=='scorekeeper'),navigation(data))
     paths=[ROOT/'index.html',ROOT/'apps/index.html',ROOT/'app-development/index.html']
     for app in data['apps']:
         repo=ROOT if app['repo']=='prodottopeak.github.io' else ROOT.parent/app['repo']
@@ -134,7 +136,6 @@ def main():
         site=repo/app['site_dir']
         if not site.is_dir():raise SystemExit(f'Missing website checkout: {site}')
         paths.extend(p for p in site.rglob('*.html') if '.git' not in p.parts and ('<footer' in p.read_text() or any('https://prodottopeak.com'+app[k] in p.read_text() for k in ['support','privacy'])))
-    changed=[]
     for p in dict.fromkeys(paths):
         if render_file(p,data):changed.append(str(p))
     sm=ROOT/'sitemap.xml';ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);tree=ET.parse(sm);rt=tree.getroot()
